@@ -15,6 +15,35 @@ Ekran główny w stylu „liquid glass” dla Android TV / Google TV, przygotowa
 - Po polsku i angielsku
 - Bez dostępu do internetu i bez zewnętrznych bibliotek
 
+## Szybki start
+
+### 1. Włącz tryb programisty na przystawce
+
+Nazwy menu mogą się trochę różnić w zależności od urządzenia.
+
+1. Wejdź w **Ustawienia → System → Informacje**.
+2. Kliknij pilotem 7 razy **Kompilacja systemu Android TV** („Build”), aż pojawi się komunikat, że jesteś programistą.
+3. Wróć do **Ustawienia → System → Opcje programisty**.
+4. Włącz **Debugowanie USB** oraz, jeśli jest taka opcja, **debugowanie przez sieć**.
+5. Zapisz adres IP przystawki z **Ustawienia → Sieć i internet**. Komputer i przystawka muszą być w tej samej sieci.
+6. Gdy na telewizorze pojawi się pytanie o zezwolenie na debugowanie, zaakceptuj je.
+
+Warto też mieć kabel **USB A-A** jako drogę ratunkową, gdyby połączenie przez sieć przestało działać.
+
+### 2. Wklej ten prompt do Claude Code
+
+```text
+Sklonuj https://github.com/slawcioooo/glass-home-tv do mojego folderu skilli (~/.claude/skills/glass-home), przeczytaj SKILL.md i zainstaluj launcher Glass Home na mojej przystawce z Android TV / Google TV.
+
+Znajdź przystawkę w mojej sieci (albo zapytaj o jej adres IP). Sprawdź, czy to możliwe i czy wystarczy wolnego miejsca. Jeśli brakuje narzędzi (adb, JDK, Android SDK), powiedz, czego brakuje i ile zajmuje, i zainstaluj dopiero po mojej zgodzie.
+
+Zapytaj o moje imię do powitania. Wykonuj kroki po jednym i sprawdzaj wynik każdego. Przed każdą zmianą na przystawce powiedz, co zrobisz i jak to cofnąć. Stary ekran główny wyłącz dopiero wtedy, gdy nowy działa i się zgodzę. Pisz do mnie po polsku.
+```
+
+### 3. Po zakończeniu
+
+Wyłącz na przystawce debugowanie USB i sieciowe.
+
 ## Jako skill
 
 ```powershell

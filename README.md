@@ -19,6 +19,35 @@ A liquid-glass home screen for Android TV / Google TV, packaged as a skill for C
 |---|---|
 | ![Bottom menu](screenshots/menu.png) | ![App options](screenshots/options.png) |
 
+## Quick start
+
+### 1. Turn on developer mode on the box
+
+Menu names vary a little between devices.
+
+1. Open **Settings → System → About**.
+2. Press OK on **Android TV OS build** 7 times, until it says you are a developer.
+3. Go back to **Settings → System → Developer options**.
+4. Turn on **USB debugging** and, if there is such an option, **network debugging**.
+5. Note the box's IP address under **Settings → Network & internet**. The computer and the box must be on the same network.
+6. When the TV asks whether to allow debugging, accept.
+
+A **USB A-A** cable is worth having as a rescue path if the network connection stops working.
+
+### 2. Paste this prompt into Claude Code
+
+```text
+Clone https://github.com/slawcioooo/glass-home-tv into my skills folder (~/.claude/skills/glass-home), read SKILL.md and install the Glass Home launcher on my Android TV / Google TV box.
+
+Find the box on my network (or ask me for its IP address). Check that it is possible and that there is enough free space. If tools are missing (adb, JDK, Android SDK), tell me what is missing and how big it is, and install only after I agree.
+
+Ask for my first name for the greeting. Run one step at a time and check the result of each. Before every change on the box, tell me what you will do and how to undo it. Disable the old home screen only after the new one works and I agree. Write to me in my language.
+```
+
+### 3. When you are done
+
+Turn USB and network debugging off on the box.
+
 ## Use it as a skill
 
 ```powershell
