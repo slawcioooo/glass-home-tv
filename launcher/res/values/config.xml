@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your first name for the greeting; leave empty to greet without a name. -->
+    <string name="owner_name" translatable="false"></string>
+</resources>

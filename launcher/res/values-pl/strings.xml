@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home">Start</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="settings">Ustawienia</string>
+    <string name="wallpaper">Tapeta</string>
+    <string name="store">Sklep Play</string>
+    <string name="open">Otwórz</string>
+    <string name="app_info">Informacje o aplikacji</string>
+    <string name="uninstall">Odinstaluj</string>
+    <string name="cannot_open">Nie można otworzyć</string>
+    <string name="night">Dobrej nocy</string>
+    <string name="morning">Dzień dobry</string>
+    <string name="day">Miłego dnia</string>
+    <string name="evening">Dobry wieczór</string>
+</resources>
